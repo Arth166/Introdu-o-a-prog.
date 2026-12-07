@@ -19,3 +19,4 @@ A leitura será encerrada quando a string STOP for informada. Essa string não r
 
 Formato da saída:
 Para cada arquivo analisado, deverá ser impressa uma linha contendo a mensagem correspondente à sua classificação, respeitando a ordem de entrada dos arquivos.'''
+
