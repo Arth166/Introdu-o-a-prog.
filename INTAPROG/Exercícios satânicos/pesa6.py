@@ -26,6 +26,27 @@ A entrada consiste em um número inteiro N (1 ≤ N ≤ 1000), representando a q
 Saída
 O programa deverá imprimir duas linhas. A primeira deverá conter a lista de cartas descartadas, na ordem em que foram descartadas. 
 A segunda deverá conter o número da última carta restante no baralho.
-
 Caso o baralho possua inicialmente apenas uma carta, a lista de cartas descartadas deverá ser vazia.'''
 
+def main():
+    n = int(input())
+    B = []
+    crial(B, n)
+    D = org(B)
+    print(B)
+    print(f'Cartas descartadas: {D}')
+    print(f'Carta restante: {B}')
+
+def org(B):
+    D = []
+    while len(B) > 1:
+        D.append(B.pop(0))
+        e = B.pop(0)
+        B.append(e)
+    return D
+def crial(N, n):
+    for i in range(1000):
+        N.append(i+1)
+        if i == n-1:
+            break
+main()

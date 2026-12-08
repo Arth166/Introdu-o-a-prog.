@@ -22,7 +22,7 @@ print(t)
 t = t[::-1]
 print(t)
 '''
-def calcula_pontuacao(p):
+'''def calcula_pontuacao(p):
     pont = 0
     for i in range(len(p)):
         if p[i] == 'a' or p[i] == 'e' or p[i] == 'i' or p[i] == 'o' or p[i] == 'u':
@@ -64,6 +64,12 @@ b = pontua_equipes(p)
 print(a)
 print(b)
 
-analisa_resultados(b)
+analisa_resultados(b)'''
 
+B = [1, 2, 3, 4]
 
+e = False
+for i in range(len(B)-1, -1, -1):
+    if i % 2 == 0:
+        B.pop(i)
+print(B)
