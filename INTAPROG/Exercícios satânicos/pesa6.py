@@ -39,14 +39,12 @@ def main():
 
 def org(B):
     D = []
-    while len(B) > 1:
+    for i in range(len(B)-1):
         D.append(B.pop(0))
         e = B.pop(0)
         B.append(e)
     return D
 def crial(N, n):
-    for i in range(1000):
+    for i in range(n):
         N.append(i+1)
-        if i == n-1:
-            break
 main()

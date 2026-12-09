@@ -80,7 +80,7 @@ def pontua_equipes(A):
 def calcula_pontuacao(p):
     pont = 0
     for i in range(len(p)):
-        if p[i] == 'a' or p[i] == 'e' or p[i] == 'i' or p[i] == 'o' or p[i] == 'u':
+        if p[i] in 'aeiou':
             pont += 2
         else:
             pont += 1
